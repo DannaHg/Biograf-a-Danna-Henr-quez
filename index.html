@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Danna Marcela Henríquez Gómez</title>
+
+  <!-- Bootstrap 5.2 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+  <!-- ═══════════════════════════ NAVBAR — Lateral pill ═══════════════════════════ -->
+  <nav class="sidenav" id="mainNav">
+    <a class="sidenav-brand" href="#inicio">DMH</a>
+    <ul class="sidenav-links">
+      <li><a href="#inicio"    class="snav-link" data-label="Inicio"><span></span></a></li>
+      <li><a href="#biografia" class="snav-link" data-label="Biografía"><span></span></a></li>
+      <li><a href="#logros"    class="snav-link" data-label="Logros"><span></span></a></li>
+      <li><a href="#galeria"   class="snav-link" data-label="Galería"><span></span></a></li>
+      <li><a href="#contacto"  class="snav-link" data-label="Contacto"><span></span></a></li>
+    </ul>
+  </nav>
+
+  <!-- Topbar mobile -->
+  <nav class="topbar-mobile" id="topbarMobile">
+    <span class="tb-brand">DMH</span>
+    <button class="tb-toggle" id="tbToggle"><i class="bi bi-grid-3x3-gap-fill"></i></button>
+    <div class="tb-menu" id="tbMenu">
+      <a href="#inicio"    onclick="closeMobileMenu()">Inicio</a>
+      <a href="#biografia" onclick="closeMobileMenu()">Biografía</a>
+      <a href="#logros"    onclick="closeMobileMenu()">Logros</a>
+      <a href="#galeria"   onclick="closeMobileMenu()">Galería</a>
+      <a href="#contacto"  onclick="closeMobileMenu()">Contacto</a>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════ HERO — Split screen ═══════════════════════════ -->
+  <section id="inicio" class="hero2">
+
+    <!-- Left panel: dark with text -->
+    <div class="hero2-left">
+      <div class="hero2-noise"></div>
+      <div class="hero2-left-inner">
+        <p class="hero2-eyebrow"><span class="hero2-line"></span> Ingeniería de Sistemas</p>
+        <h1 class="hero2-name">
+          <span class="hero2-first">Danna</span>
+          <span class="hero2-last">Marcela</span>
+          <span class="hero2-surname">Henríquez Gómez</span>
+        </h1>
+        <p class="hero2-desc">
+          Estudiante de 7mo semestre · Auxiliar de Seguridad &amp; SysAdmin en TumiPay S.A.S. · Futura <em>AWS Cloud Practitioner</em>
+        </p>
+        <div class="hero2-chips">
+          <span><i class="bi bi-geo-alt-fill"></i> Sabanalarga, Atlántico</span>
+          <span><i class="bi bi-mortarboard-fill"></i> Unicosta</span>
+          <span><i class="bi bi-cloud-fill"></i> AWS</span>
+        </div>
+        <div class="hero2-actions">
+          <a href="#biografia" class="hero2-btn-main">Mi historia <i class="bi bi-arrow-right"></i></a>
+          <a href="#contacto"  class="hero2-btn-ghost">Contacto</a>
+        </div>
+      </div>
+      <!-- Floating stats -->
+      <div class="hero2-stats">
+        <div class="h2stat"><span>20</span><small>años</small></div>
+        <div class="h2stat"><span>7°</span><small>semestre</small></div>
+        <div class="h2stat"><span>2026</span><small>1er trabajo</small></div>
+      </div>
+    </div>
+
+    <!-- Right panel: photo full bleed -->
+    <div class="hero2-right">
+      <div class="hero2-photo-overlay"></div>
+      <img src="img/photo_5015030958910016513_y.jpg" alt="Danna Marcela" class="hero2-photo"/>
+      <div class="hero2-caption">
+        <i class="bi bi-shield-lock-fill"></i>
+        SysAdmin · TumiPay S.A.S.
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ═══════════════════════════ BIOGRAFÍA — Magazine layout ═══════════════════════════ -->
+  <section id="biografia" class="bio2-section">
+
+    <!-- Section label strip -->
+    <div class="bio2-label-strip">
+      <span class="bio2-strip-tag">01 · Biografía</span>
+      <span class="bio2-strip-rule"></span>
+      <span class="bio2-strip-sub">Quién soy</span>
+    </div>
+
+    <!-- Magazine grid -->
+    <div class="bio2-grid">
+
+      <!-- Large photo tile -->
+      <div class="bio2-tile bio2-tile-photo">
+        <img src="img/photo_5015030958910016460_y.jpg"alt="Danna Marcela"/>
+        <div class="bio2-photo-badge">
+          <i class="bi bi-heart-fill"></i> Navidad &amp; familia
+        </div>
+      </div>
+
+      <!-- Title + intro tile -->
+      <div class="bio2-tile bio2-tile-intro">
+        <p class="bio2-kicker">Sobre mí</p>
+        <h2 class="bio2-headline">La curiosidad<br/><em>siempre abre</em><br/>una puerta.</h2>
+        <p class="bio2-body">
+          Nací el <strong>29 de noviembre de 2005</strong> en Sabanalarga, Atlántico. Crecí rodeada del amor de mis padres, <strong>Evelia y Fabián</strong>, y mis hermanas <strong>María Cecilia</strong> (Ingeniería Industrial) y <strong>Valería</strong> (Administración de Empresas). Ellos son mi motor a seguir y mi inspiración diaria.
+        </p>
+        <p class="bio2-body">
+          Estudio <strong>Ingeniería de Sistemas</strong> en la CUC, cursando 7mo semestre, y trabajo como <strong>Auxiliar de Seguridad y SysAdmin</strong> en <strong>TumiPay S.A.S.</strong> Además, me estoy certificando en <strong>AWS Cloud Practitioner</strong>.
+        </p>
+      </div>
+
+      <!-- Personality tile -->
+      <div class="bio2-tile bio2-tile-persona">
+        <p class="bio2-tile-label">Cómo me defino</p>
+        <div class="bio2-persona-list">
+          <div class="bio2-persona-item"><i class="bi bi-heart-pulse-fill"></i><span>Empática</span></div>
+          <div class="bio2-persona-item"><i class="bi bi-lightbulb-fill"></i><span>Curiosa</span></div>
+          <div class="bio2-persona-item"><i class="bi bi-check2-all"></i><span>Responsable</span></div>
+          <div class="bio2-persona-item"><i class="bi bi-chat-heart-fill"></i><span>Amable</span></div>
+          <div class="bio2-persona-item"><i class="bi bi-stars"></i><span>Carismática</span></div>
+        </div>
+      </div>
+
+      <!-- Childhood photo tile -->
+      <div class="bio2-tile bio2-tile-small-photo">
+        <img src="img/photo_5019722781184166806_y.jpg" alt="Frase"/>
+        <div class="bio2-small-badge">Mi frase Motivacional🌸</div>
+      </div>
+
+    </div>
+
+    <!-- ─── Línea de tiempo: tarjetas horizontales desplazables ─── -->
+    <div class="tl2-section">
+      <div class="bio2-label-strip tl2-header">
+        <span class="bio2-strip-tag">01b · Línea de Tiempo</span>
+        <span class="bio2-strip-rule"></span>
+        <span class="bio2-strip-sub">Mi camino</span>
+      </div>
+
+      <div class="tl2-scroll-wrap">
+        <div class="tl2-track">
+
+          <div class="tl2-card tl2-card-accent">
+            <div class="tl2-icon"><i class="bi bi-star-fill"></i></div>
+            <span class="tl2-year">2005</span>
+            <h4>Nació una estrella ✨</h4>
+            <p>El 29 de noviembre llegué al mundo en Sabanalarga, Atlántico, para alegría de toda mi familia.</p>
+          </div>
+
+          <div class="tl2-card">
+            <div class="tl2-icon"><i class="bi bi-balloon-heart-fill"></i></div>
+            <span class="tl2-year">2006 – 2021</span>
+            <h4>Infancia y adolescencia</h4>
+            <p>Una infancia llena de amor junto a mis padres y hermanas. Crecí con valores sólidos y muchos retos, como decidir qué quería estudiar.</p>
+          </div>
+
+          <div class="tl2-card tl2-card-accent">
+            <div class="tl2-icon"><i class="bi bi-mortarboard-fill"></i></div>
+            <span class="tl2-year">2022</span>
+            <h4>Graduación con honores 🎓</h4>
+            <p>Me gradué con honores. Proyecto destacado: <em>"Influencia de la personalidad en el desempeño académico — Escuela Normal Superior Santa Teresita"</em>.</p>
+          </div>
+
+          <div class="tl2-card">
+            <div class="tl2-icon"><i class="bi bi-building-fill"></i></div>
+            <span class="tl2-year">2023</span>
+            <h4>Universidad de la Costa 🏛️</h4>
+            <p>Inicié <strong>Ingeniería de Sistemas</strong> en la CUC, Barranquilla. Actualmente en <strong>7mo semestre</strong>.</p>
+          </div>
+
+          <div class="tl2-card tl2-card-accent">
+            <div class="tl2-icon"><i class="bi bi-shield-lock-fill"></i></div>
+            <span class="tl2-year">5 Ene · 2026</span>
+            <h4>Primer trabajo 💼</h4>
+            <p>Comencé en <strong>TumiPay S.A.S.</strong> como Auxiliar de Seguridad y SysAdmin. Un orgullo a mis 20 años.</p>
+          </div>
+
+          <div class="tl2-card">
+            <div class="tl2-icon"><i class="bi bi-cloud-fill"></i></div>
+            <span class="tl2-year">2026 · En curso</span>
+            <h4>Certificación AWS ☁️</h4>
+            <p>Me preparo para obtener el <strong>AWS Cloud Practitioner</strong> y seguir creciendo en tecnología cloud.</p>
+          </div>
+
+        </div>
+        <div class="tl2-progress-bar"><div class="tl2-progress-fill" id="tlProgress"></div></div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ═══════════════════════════ LOGROS ═══════════════════════════ -->
+  <section id="logros" class="section-pad logros-section">
+    <div class="container">
+      <div class="section-header text-center mb-5">
+        <p class="section-tag">02 · Logros</p>
+        <h2 class="section-title">Mis conquistas</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="row g-4">
+        <!-- Logro 1 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="logro-card">
+            <div class="logro-icon-wrap">
+              <div class="logro-icon"><i class="bi bi-award-fill"></i></div>
+            </div>
+            <div class="logro-body">
+              <span class="logro-year">2022</span>
+              <h4>Graduación con honores</h4>
+              <p>Me gradué del bachillerato con honores, siendo reconocida por uno de los mejores proyectos de investigación: <em>"Influencia de la personalidad en el desempeño académico de los estudiantes de la escuela Normal Superior Santa Teresita"</em>.</p>
+            </div>
+          </div>
+        </div>
+        <!-- Logro 2 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="logro-card featured">
+            <div class="logro-icon-wrap">
+              <div class="logro-icon"><i class="bi bi-briefcase-fill"></i></div>
+            </div>
+            <div class="logro-body">
+              <span class="logro-year">2026 · Ene</span>
+              <h4>Primera experiencia laboral</h4>
+              <p>A mis 20 años, comencé a trabajar en <strong>TumiPay</strong> (pasarela de pagos) como Auxiliar de Seguridad y SysAdmin, un cargo directamente relacionado con mi carrera. Esto me permite aportar económicamente a mi familia y costear mis estudios.</p>
+            </div>
+          </div>
+        </div>
+        <!-- Logro 3 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="logro-card">
+            <div class="logro-icon-wrap">
+              <div class="logro-icon"><i class="bi bi-cloud-check-fill"></i></div>
+            </div>
+            <div class="logro-body">
+              <span class="logro-year">2026 · En curso</span>
+              <h4>Certificación AWS Cloud</h4>
+              <p>Me estoy preparando para obtener la certificación <strong>AWS Cloud Practitioner</strong>, consolidando mis conocimientos en computación en la nube y seguridad informática.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Empresa TumiPay -->
+      <div class="row mt-5">
+        <div class="col-12">
+          <div class="empresa-card">
+            <div class="row align-items-center g-4">
+              <div class="col-md-3 text-center">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZhzP_NqEob88oTrYuRgGg-sTd1BGA3fvTKw&s" alt="TumiPay" class="empresa-logo"/>
+              </div>
+              <div class="col-md-9">
+                <h4 class="empresa-title">TumiPay — Mi primer trabajo</h4>
+                <p class="empresa-desc">TumiPay es una pasarela de pagos que facilita transacciones y funciones masivas. Dentro del equipo de tecnología, me desempeño como <strong>Auxiliar de Seguridad y SysAdmin</strong>, gestionando la infraestructura tecnológica y asegurando la integridad de los sistemas.</p>
+                <div class="d-flex flex-wrap gap-2 mt-3">
+                  <span class="empresa-tag"><i class="bi bi-shield-check"></i> Seguridad</span>
+                  <span class="empresa-tag"><i class="bi bi-server"></i> SysAdmin</span>
+                  <span class="empresa-tag"><i class="bi bi-credit-card"></i> Fintech</span>
+                  <span class="empresa-tag"><i class="bi bi-cloud"></i> Cloud</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Universidad -->
+      <div class="row mt-4">
+        <div class="col-12">
+          <div class="empresa-card uni-card">
+            <div class="row align-items-center g-4">
+              <div class="col-md-3 text-center">
+                <img src="https://zonacero.com/sites/default/files/styles/1280_x_530_noticia_interna/public/2020/7/07/foto_detalle/unicosta_1_0.jpg?itok=2Vmhk42U" alt="Universidad de la Costa" class="empresa-logo"/>
+              </div>
+              <div class="col-md-9">
+                <h4 class="empresa-title">Universidad de la Costa (CUC)</h4>
+                <p class="empresa-desc">Estudio <strong>Ingeniería de Sistemas</strong> en la Universidad de la Costa, Barranquilla. Una institución que ha abierto las puertas a mi formación profesional en tecnología, donde además comparto camino con mis hermanas.</p>
+                <div class="d-flex flex-wrap gap-2 mt-3">
+                  <span class="empresa-tag"><i class="bi bi-cpu"></i> Ing. de Sistemas</span>
+                  <span class="empresa-tag"><i class="bi bi-geo-alt"></i> Barranquilla</span>
+                  <span class="empresa-tag"><i class="bi bi-calendar3"></i> 2023 – Presente</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ GALERÍA ═══════════════════════════ -->
+  <section id="galeria" class="section-pad">
+    <div class="container">
+      <div class="section-header text-center mb-5">
+        <p class="section-tag">03 · Galería</p>
+        <h2 class="section-title">Momentos que me definen</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="row g-3">
+        <div class="col-md-4">
+          <div class="gallery-item" data-bs-toggle="modal" data-bs-target="#galModal" data-img="photo_5015030958910016459_y.jpg" data-caption="Mis primeros años — una niña llena de vida en Sabanalarga 🌸">
+            <img src="img/photo_5015030958910016459_y.jpg" alt="Danna de pequeña"/>
+            <div class="gallery-overlay">
+              <i class="bi bi-zoom-in"></i>
+              <p>Mis primeros años</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="gallery-item" data-bs-toggle="modal" data-bs-target="#galModal" data-img="photo_5015030958910016513_y.jpg" data-caption="Navidad con estilo 🌲✨">
+            <img src="https://media.licdn.com/dms/image/v2/D4E1FAQGPwwit4PD6ew/feedshare-document-images_800/B4EZxTqgvBJgAo-/2/1770930181392?e=1773878400&v=beta&t=BJ_s7Hkdh_hfcw9k9x_qixUNj11OwI4nspzbpaIAzCg" alt="Danna vestido verde navidad"/>
+            <div class="gallery-overlay">
+              <i class="bi bi-zoom-in"></i>
+              <p>Mi Primer Trabajo - Team TumiPay</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="gallery-item" data-bs-toggle="modal" data-bs-target="#galModal" data-img="photo_5015030958910016460_y.jpg" data-caption="Una noche especial — así soy hoy ✨">
+            <img src="https://aem-all.accor.com/content/dam/all/hubs/americas/latam/generic-images/all-magazine/lugares-turisticos-de-medellin-2024-1.jpg" alt="Danna hoy"/>
+            <div class="gallery-overlay">
+              <i class="bi bi-zoom-in"></i>
+              <p>Mi Ciudad Favorita - Medellín</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="gallery-item" data-bs-toggle="modal" data-bs-target="#galModal" data-img="photo_5015030958910016461_y.jpg" data-caption="Navidad en familia — lo que más amo 🎄">
+            <img src="img/photo_5015030958910016461_y.jpg" alt="Danna en Navidad"/>
+            <div class="gallery-overlay">
+              <i class="bi bi-zoom-in"></i>
+              <p>Navidad en familia</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="gallery-item" data-bs-toggle="modal" data-bs-target="#galModal" data-img="photo_5015030958910016521_y.jpg" data-caption="En casa, en Navidad 🎅🏻">
+            <img src="img/photo_5015030958910016521_y.jpg" alt="Danna en casa navidad"/>
+            <div class="gallery-overlay">
+              <i class="bi bi-zoom-in"></i>
+              <p>En casa, en Navidad</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal galería -->
+  <div class="modal fade" id="galModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content gal-modal-content">
+        <button type="button" class="btn-close-modal" data-bs-dismiss="modal"><i class="bi bi-x-lg"></i></button>
+        <img src="" id="modalImg" alt="" class="modal-full-img"/>
+        <p id="modalCaption" class="modal-caption"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════ CONTACTO ═══════════════════════════ -->
+  <section id="contacto" class="section-pad contacto-section">
+    <div class="container">
+      <div class="section-header text-center mb-5">
+        <p class="section-tag">04 · Contacto</p>
+        <h2 class="section-title">¡Hablemos!</h2>
+        <div class="section-divider"></div>
+        <p class="section-sub">¿Tienes alguna pregunta, propuesta o simplemente quieres saludar? Escríbeme 💌</p>
+      </div>
+      <div class="row justify-content-center g-4">
+        <div class="col-lg-5">
+          <div class="contact-info-card">
+            <h4 class="contact-info-title">Información de contacto</h4>
+            <div class="contact-info-item">
+              <div class="contact-icon"><i class="bi bi-geo-alt-fill"></i></div>
+              <div>
+                <strong>Ubicación</strong>
+                <p>Sabanalarga, Atlántico, Colombia</p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-icon"><i class="bi bi-mortarboard-fill"></i></div>
+              <div>
+                <strong>Universidad</strong>
+                <p>Universidad de la Costa — Ing. Sistemas</p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-icon"><i class="bi bi-briefcase-fill"></i></div>
+              <div>
+                <strong>Empresa</strong>
+                <p>TumiPay — Auxiliar de Seguridad & SysAdmin</p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-icon"><i class="bi bi-cloud-fill"></i></div>
+              <div>
+                <strong>Certificación</strong>
+                <p>AWS Cloud Practitioner (en progreso)</p>
+              </div>
+            </div>
+            <div class="contact-social mt-4">
+              <a href="#" class="social-btn" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+              <a href="#" class="social-btn" title="GitHub"><i class="bi bi-github"></i></a>
+              <a href="#" class="social-btn" title="Instagram"><i class="bi bi-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="mb-3">
+              <label class="form-label">Tu nombre</label>
+              <input type="text" class="form-control custom-input" placeholder="¿Cómo te llamas?" required/>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Correo electrónico</label>
+              <input type="email" class="form-control custom-input" placeholder="tu@correo.com" required/>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Asunto</label>
+              <input type="text" class="form-control custom-input" placeholder="¿Sobre qué quieres hablar?"/>
+            </div>
+            <div class="mb-4">
+              <label class="form-label">Mensaje</label>
+              <textarea class="form-control custom-input" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+            </div>
+            <button type="button" class="btn btn-primary-custom w-100" onclick="sendMsg()">
+              <i class="bi bi-send-fill me-2"></i>Enviar mensaje
+            </button>
+            <div id="formMsg" class="form-feedback mt-3 d-none">
+              <i class="bi bi-check-circle-fill"></i> ¡Mensaje enviado! Te responderé pronto 💖
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+  <footer class="site-footer">
+    <div class="container text-center">
+      <p class="footer-name">Danna Marcela Henríquez Gómez</p>
+      <p class="footer-sub">Ingeniería de Sistemas · Universidad de la Costa · TumiPay</p>
+      <p class="footer-copy">© 2025 · Hecho con <i class="bi bi-heart-fill text-pink"></i> · Sabanalarga, Atlántico</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
